@@ -1,0 +1,27 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+npm-debug.log*
+
+# Database
+backend/database/*.sqlite
+backend/database/*.sqlite-journal
+backend/database/backups/*.sqlite
+
+# Uploads
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# PWA generated
+frontend/dev-dist/
